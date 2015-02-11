@@ -8,7 +8,7 @@ Install the `create-project` tool if necessary.
 
 Then create a new module with an optional description.
 
-    create-project my-debitoor-module e-conomic/debitoor-module-template --description "My module"
-    cd my-debitoor-module
+    create-project my-module e-conomic/debitoor-module-template --description "My module"
+    cd my-module
     npm install
     npm test
