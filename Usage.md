@@ -1,7 +1,5 @@
 Debitoor project template for modules. Use it to setup the usual testing tools we use (mocha, jshint and chai) with the preferred options. Used with the [create-project](https://github.com/mafintosh/create-project) command-line tool.
 
-# Usage
-
 Install the `create-project` tool if necessary.
 
     npm install -g create-project
